@@ -1039,5 +1039,90 @@
    "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
    "source": "https://sketchfab.com/3d-models/land-rover-defender-110-5773ec04488b46148816b5f7a9f3f44f"
   }
+ },
+ "civita": {
+  "wb": 1.33,
+  "htF": 0.768,
+  "htR": 0.758,
+  "wrF": 0.32,
+  "wrR": 0.32,
+  "twF": 0.207,
+  "twR": 0.205,
+  "zf": 2.187,
+  "zr": -1.925,
+  "hw": 1.054,
+  "h": 1.947,
+  "low": 0.157,
+  "belt": 0.952,
+  "plate": [
+   [
+    0,
+    0.469,
+    2.193,
+    0.568,
+    0.134
+   ],
+   [
+    0,
+    0.916,
+    -1.822,
+    0.516,
+    0.115
+   ]
+  ],
+  "room": {
+   "F": {
+    "straight": 0.06,
+    "pre": 0,
+    "lock": [
+     [
+      0.15,
+      0.06
+     ],
+     [
+      0.3,
+      0.06
+     ],
+     [
+      0.45,
+      0.06
+     ],
+     [
+      0.6,
+      0.06
+     ]
+    ]
+   },
+   "R": {
+    "straight": 0.085,
+    "pre": 0
+   }
+  },
+  "layers": 4,
+  "size": 1024,
+  "srcTri": 34237,
+  "tri": {
+   "err": 0.0002,
+   "body": 24651,
+   "glass": 697,
+   "wheelF": 1852,
+   "wheelR": 1864
+  },
+  "drawn": 32780,
+  "lod": [
+   9305,
+   1066
+  ],
+  "kb": [
+   370,
+   119,
+   355
+  ],
+  "credit": {
+   "title": "(FREE) 1995 Fiat Punto GT",
+   "author": "Karol Miklas (https://sketchfab.com/karolmiklas)",
+   "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+   "source": "https://sketchfab.com/3d-models/free-1995-fiat-punto-gt-48db6facb4b64e99b60f36b8c01185e1"
+  }
  }
 }

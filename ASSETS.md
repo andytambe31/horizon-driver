@@ -54,21 +54,18 @@ Site terms: [Poly Haven](https://polyhaven.com/license), [ambientCG](https://doc
 | classic | 80s Generic midsize sedan - Low poly model | Fairheaven LT '80 | https://sketchfab.com/3d-models/80s-generic-midsize-sedan-low-poly-model-e2678da920cc4be68dbc193727919ffb |
 | older | 80 American Sedan - Low poly model | Negotiator '80 | https://sketchfab.com/3d-models/80-american-sedan-low-poly-model-892b2684fb37442299bfad9222cf331c |
 
-## 2. Trees and props (Poly Haven, CC0, no credit required, redistribution allowed)
+## 2. Props (Poly Haven, CC0, no credit required, redistribution allowed)
+
+Trees are no longer pictures of scanned trees. Since 30 December 2026 all seven kinds are grown and painted by `src/33_trees.js` (own work); the seventeen files baked from four Poly Haven trees left the repository with that change.
 
 | Files | Source | Authors |
 |---|---|---|
-| `tree_jac_{cards,imp}_{col,nor}.webp` (4) | https://polyhaven.com/a/jacaranda_tree | Rico Cilliers, Rob Tuytel |
-| `tree_small_{cards,imp}_{col,nor}.webp` (4) | https://polyhaven.com/a/tree_small_02 | Rico Cilliers |
-| `tree_fir_a_{cards,imp}_{col,nor}.webp` (4) | https://polyhaven.com/a/fir_tree_01 | Rob Tuytel, Rico Cilliers |
-| `tree_sap_{cards,imp}_{col,nor}.webp` (4) | https://polyhaven.com/a/fir_sapling_medium | Rob Tuytel, Rico Cilliers |
-| `trees.json` | Trunks, limbs and card layout from the four trees above | As above |
 | `prop_fern_col.webp` | https://polyhaven.com/a/fern_02 | Rob Tuytel, Rico Cilliers |
 | `prop_rock_col.webp`, `prop_rock_nor.webp` | https://polyhaven.com/a/rock_moss_set_01 | Kless Gyzen |
 | `prop_stump_col.webp`, `prop_stump_nor.webp` | https://polyhaven.com/a/tree_stump_01 | Rob Tuytel |
 | `props.json` | Geometry of the fern, rock and stump above | As above |
 
-**Changes.** Trees (`tools/bake_trees.html`, `tools/bake_trunks.mjs`): branches rendered to flat cards, whole trees rendered from eight sides, trunks and limbs simplified or rebuilt. Props (`tools/bake_props.mjs`): one variant taken from each set, simplified to three levels, textures converted to WebP.
+**Changes.** Props (`tools/bake_props.mjs`): one variant taken from each set, simplified to three levels, textures converted to WebP.
 
 ## 3. Ground, road and wall surfaces (Poly Haven, CC0, no credit required, redistribution allowed)
 
@@ -118,15 +115,15 @@ Site terms: [Poly Haven](https://polyhaven.com/license), [ambientCG](https://doc
 
 Both are works of the US government. The game thanks them in its credits by choice.
 
-## 6. Code used at runtime (MIT, redistribution allowed)
+## 6. Code loaded at runtime (MIT, redistribution allowed)
 
-Copies of release 0.160.0 are in `vendor/three`, unchanged, with the licence in `vendor/three/LICENSE`.
+Stored in `vendor/three` with checksums and loaded from there; nothing is fetched from the network. The links show where the copies came from. Keep the licence notices.
 
 | Module | Source | Copyright |
 |---|---|---|
-| `three.module.js` | vendor/three/build/three.module.min.js | © 2010-2023 three.js authors |
-| `GLTFLoader.js` and the `BufferGeometryUtils.js` it imports | vendor/three/examples/jsm/loaders/GLTFLoader.js | © 2010-2023 three.js authors |
-| `meshopt_decoder.module.js` (meshoptimizer 0.18) | vendor/three/examples/jsm/libs/meshopt_decoder.module.js | © 2016-2022 Arseny Kapoulkine |
+| `three.module.js` | https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js | © 2010-2023 three.js authors |
+| `GLTFLoader.js` and the `BufferGeometryUtils.js` it imports | https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/loaders/GLTFLoader.js | © 2010-2023 three.js authors |
+| `meshopt_decoder.module.js` (meshoptimizer 0.18) | https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/libs/meshopt_decoder.module.js | © 2016-2022 Arseny Kapoulkine |
 
 Licence: https://github.com/mrdoob/three.js/blob/r160/LICENSE. No changes to the files; the game patches some Three.js shaders while running.
 
@@ -238,6 +235,13 @@ All CC BY 4.0, obtained as GLB from the Objaverse dataset, which mirrors freely 
 
 Changes made to every one: scaled to the real length, badges and props left out, hidden faces removed, simplified under an absolute error limit, materials re-tagged for the game's car shader, wheels split off, several bodies raised 12 to 35 mm so that the tyres have room to move.
 
+### The starter car: `civita.glb`, `civita_lod.glb`, `civita.webp` (added 30 December 2026)
+Civita 1.5 is based on ["(FREE) 1995 Fiat Punto GT"](https://sketchfab.com/3d-models/free-1995-fiat-punto-gt-48db6facb4b64e99b60f36b8c01185e1) by Karol Miklas (lionsharp), CC BY 4.0, checked with Sketchfab on 30 December 2026. The author's note: free for use in projects, also commercial, credit welcome. 34,237 triangles in the source, 32,780 drawn, 845 KB.
+Made by `tools/prep_civita.mjs`, then `tools/bake_car.mjs`: badges (925 triangles) and tire lettering removed, the yellow turned into a neutral layer that takes any paint, wheels straightened, body scaled to the 2.66 m wheelbase and wheels to the 0.32 m radius the car already drove on. Mass, tires, engine, springs, wheelbase, track and wheel radius are the old numbers; the crash box is 12 cm shorter at each end, to match the body.
+
+### Licences looked up again on 30 December 2026
+Every model above was obtained as CC BY 4.0 from the Objaverse copy, and its file says so. Sketchfab's own pages now show **CC BY-NonCommercial** for four of them, all by Lexyc16: Fairway 24Z, Corvin E3 Sport, Aldren H4 and Auriga V12. Three pages are gone (Castellari Dodici, Afsona, the light box truck). A Creative Commons licence cannot be withdrawn from a copy already received under it, but anyone who wants to sell this game should ask the author or replace those four first. The rest still read CC BY.
+
 ### Looked at and turned down
 
 | Model | Reason |
@@ -249,6 +253,81 @@ Changes made to every one: scaled to the real length, badges and props left out,
 | Uploads stating Assetto Corsa or similar as origin; David_Holiday uploads | taken from, or probably taken from, commercial games |
 | `8367a42e` and similar concepts | cartoon proportions |
 | Urus `32964087`, Land Explorer `343551d3`, `86d5ad6f`, Lotus `75e9045a` | broken textures, holes, no materials |
+
+## The kit: `kit.glb`, `kit.json`, `kit_c.webp`, `kit_n.webp` (added 30 December 2026)
+Tools, lamps, containers, shelves, a gas pump and a lift, baked together by `tools/bake_props.mjs` from the list in `tools/prop_table.mjs`: two levels of detail each, one set of pictures (8 pages, about 56 MB on the graphics chip), 5.4 MB to download. Poly Haven things are CC0. The pump and the lift are CC BY 4.0, checked with Sketchfab on 30 December 2026, credit required. The pump was recolored and its lettering and stickers painted over.
+
+| Source | Author | Licence | In the kit (triangles near/far) |
+|---|---|---|---|
+| [metal_tool_chest](https://polyhaven.com/a/metal_tool_chest) | Poly Haven | CC0 | `chest` 3,596/488 |
+| [metal_toolbox](https://polyhaven.com/a/metal_toolbox) | Poly Haven | CC0 | `toolbox` 2,196/297 |
+| [tool_cart](https://polyhaven.com/a/tool_cart) | Poly Haven | CC0 | `cart` 4,195/570 |
+| [steel_frame_shelves_02](https://polyhaven.com/a/steel_frame_shelves_02) | Poly Haven | CC0 | `shelfA` 1,498/210 |
+| [worn_metal_rack](https://polyhaven.com/a/worn_metal_rack) | Poly Haven | CC0 | `shelfB` 1,606/236 |
+| [steel_frame_shelves_03](https://polyhaven.com/a/steel_frame_shelves_03) | Poly Haven | CC0 | `shelfC` 2,399/334 |
+| [old_tyre](https://polyhaven.com/a/old_tyre) | Poly Haven | CC0 | `tyre` 1,300/182 |
+| [rusted_wheel_rim_01](https://polyhaven.com/a/rusted_wheel_rim_01) | Poly Haven | CC0 | `rim` 1,700/238 |
+| [bench_vice_01](https://polyhaven.com/a/bench_vice_01) | Poly Haven | CC0 | `vise` 1,500/224 |
+| [drill_press_01](https://polyhaven.com/a/drill_press_01) | Poly Haven | CC0 | `press` 4,597/641 |
+| [portable_welding_cart](https://polyhaven.com/a/portable_welding_cart) | Poly Haven | CC0 | `welder` 4,173/587 |
+| [old_military_compressor](https://polyhaven.com/a/old_military_compressor) | Poly Haven | CC0 | `compressor` 6,275/727 |
+| [mounted_fluorescent_lights](https://polyhaven.com/a/mounted_fluorescent_lights) | Poly Haven | CC0 | `lampFluor` 854/125 |
+| [desk_lamp_arm_01](https://polyhaven.com/a/desk_lamp_arm_01) | Poly Haven | CC0 | `lampArm` 2,464/264 |
+| [caged_hanging_light](https://polyhaven.com/a/caged_hanging_light) | Poly Haven | CC0 | `lampCage` 1,849/263 |
+| [industrial_pipe_lamp](https://polyhaven.com/a/industrial_pipe_lamp) | Poly Haven | CC0 | `lampPipe` 1,198/167 |
+| [combination_wrench](https://polyhaven.com/a/combination_wrench) | Poly Haven | CC0 | `wrench` 420/60 |
+| [adjustable_wrench](https://polyhaven.com/a/adjustable_wrench) | Poly Haven | CC0 | `wrenchA` 493/72 |
+| [pipe_wrench](https://polyhaven.com/a/pipe_wrench) | Poly Haven | CC0 | `wrenchP` 699/98 |
+| [ratchet_wrench](https://polyhaven.com/a/ratchet_wrench) | Poly Haven | CC0 | `ratchet` 499/70 |
+| [pliers](https://polyhaven.com/a/pliers) | Poly Haven | CC0 | `pliers` 643/64 |
+| [tongue_groove_pliers](https://polyhaven.com/a/tongue_groove_pliers) | Poly Haven | CC0 | `pliersT` 456/59 |
+| [cross_pein_hammer](https://polyhaven.com/a/cross_pein_hammer) | Poly Haven | CC0 | `hammer` 420/60 |
+| [screwdriver](https://polyhaven.com/a/screwdriver) | Poly Haven | CC0 | `driver` 300/60 |
+| [screwdrivers_02](https://polyhaven.com/a/screwdrivers_02) | Poly Haven | CC0 | `drivers` 500/70 |
+| [handsaw_wood](https://polyhaven.com/a/handsaw_wood) | Poly Haven | CC0 | `saw` 378/60 |
+| [metal_jerrycan](https://polyhaven.com/a/metal_jerrycan) | Poly Haven | CC0 | `jerry` 1,498/209 |
+| [plastic_jerrycan](https://polyhaven.com/a/plastic_jerrycan) | Poly Haven | CC0 | `jerryP` 1,000/140 |
+| [oil_tin](https://polyhaven.com/a/oil_tin) | Poly Haven | CC0 | `oilTin` 619/86 |
+| [small_oil_can_01](https://polyhaven.com/a/small_oil_can_01) | Poly Haven | CC0 | `oilCan` 1,480/181 |
+| [multi_cleaner_5_litre](https://polyhaven.com/a/multi_cleaner_5_litre) | Poly Haven | CC0 | `jug` 620/86 |
+| [all_purpose_cleaner](https://polyhaven.com/a/all_purpose_cleaner) | Poly Haven | CC0 | `cleaner` 620/84 |
+| [cleaner_tin_01](https://polyhaven.com/a/cleaner_tin_01) | Poly Haven | CC0 | `tin` 480/66 |
+| [lubricant_spray](https://polyhaven.com/a/lubricant_spray) | Poly Haven | CC0 | `lube` 553/59 |
+| [spray_paint_bottles](https://polyhaven.com/a/spray_paint_bottles) | Poly Haven | CC0 | `spray` 449/62 |
+| [cardboard_box_01](https://polyhaven.com/a/cardboard_box_01) | Poly Haven | CC0 | `carton` 900/126 |
+| [wooden_crate_01](https://polyhaven.com/a/wooden_crate_01) | Poly Haven | CC0 | `crate` 1,100/152 |
+| [plastic_container](https://polyhaven.com/a/plastic_container) | Poly Haven | CC0 | `tub` 800/112 |
+| [wooden_bucket_01](https://polyhaven.com/a/wooden_bucket_01) | Poly Haven | CC0 | `bucket` 899/126 |
+| [metal_stool_01](https://polyhaven.com/a/metal_stool_01) | Poly Haven | CC0 | `stoolM` 1,299/175 |
+| [boombox](https://polyhaven.com/a/boombox) | Poly Haven | CC0 | `boombox` 1,896/266 |
+| [wall_clock](https://polyhaven.com/a/wall_clock) | Poly Haven | CC0 | `clock` 900/123 |
+| [vintage_radio_transceiver](https://polyhaven.com/a/vintage_radio_transceiver) | Poly Haven | CC0 | `radio` 2,479/363 |
+| [retro_multimeter](https://polyhaven.com/a/retro_multimeter) | Poly Haven | CC0 | `meter` 1,229/139 |
+| [clipboard](https://polyhaven.com/a/clipboard) | Poly Haven | CC0 | `clipboard` 606/64 |
+| [metal_office_desk](https://polyhaven.com/a/metal_office_desk) | Poly Haven | CC0 | `desk` 2,199/307 |
+| [wooden_ladder](https://polyhaven.com/a/wooden_ladder) | Poly Haven | CC0 | `ladder` 1,454/168 |
+| [wooden_broom](https://polyhaven.com/a/wooden_broom) | Poly Haven | CC0 | `broom` 1,200/164 |
+| [dustpan](https://polyhaven.com/a/dustpan) | Poly Haven | CC0 | `dustpan` 500/70 |
+| [rusted_spade_01](https://polyhaven.com/a/rusted_spade_01) | Poly Haven | CC0 | `spade` 900/126 |
+| [hand_truck](https://polyhaven.com/a/hand_truck) | Poly Haven | CC0 | `handtruck` 2,027/293 |
+| [tire_pump](https://polyhaven.com/a/tire_pump) | Poly Haven | CC0 | `pump` 898/126 |
+| [korean_fire_extinguisher_01](https://polyhaven.com/a/korean_fire_extinguisher_01) | Poly Haven | CC0 | `extinguisher` 1,499/209 |
+| [rubber_boots](https://polyhaven.com/a/rubber_boots) | Poly Haven | CC0 | `boots` 1,300/182 |
+| [metal_trash_can](https://polyhaven.com/a/metal_trash_can) | Poly Haven | CC0 | `trash` 1,698/238, `trashOld` 1,696/236 |
+| [trashbag](https://polyhaven.com/a/trashbag) | Poly Haven | CC0 | `trashbag` 900/126 |
+| [garden_hose_wall_mounted_01](https://polyhaven.com/a/garden_hose_wall_mounted_01) | Poly Haven | CC0 | `hose` 2,092/254 |
+| [exterior_aircon_unit](https://polyhaven.com/a/exterior_aircon_unit) | Poly Haven | CC0 | `aircon` 1,790/249 |
+| [power_box_01](https://polyhaven.com/a/power_box_01) | Poly Haven | CC0 | `meterBox` 1,725/251 |
+| [utility_box_01](https://polyhaven.com/a/utility_box_01) | Poly Haven | CC0 | `utilA` 1,100/154 |
+| [utility_box_02](https://polyhaven.com/a/utility_box_02) | Poly Haven | CC0 | `utilB` 1,300/181 |
+| [propane_tank](https://polyhaven.com/a/propane_tank) | Poly Haven | CC0 | `propane` 966/126 |
+| [wooden_picnic_table](https://polyhaven.com/a/wooden_picnic_table) | Poly Haven | CC0 | `picnic` 1,800/251 |
+| [planter_box_01](https://polyhaven.com/a/planter_box_01) | Poly Haven | CC0 | `planter` 1,300/182 |
+| [water_manhole_cover](https://polyhaven.com/a/water_manhole_cover) | Poly Haven | CC0 | `manhole` 304/70 |
+| [security_light](https://polyhaven.com/a/security_light) | Poly Haven | CC0 | `security` 844/98 |
+| [industrial_wall_sconce](https://polyhaven.com/a/industrial_wall_sconce) | Poly Haven | CC0 | `sconce` 1,394/196 |
+| [gas pump](https://sketchfab.com/3d-models/gas-pump-add0f902b9164718bd0540e88bf9927e) | 打螺丝 | CC-BY-4.0 | `gasPump` 13,405/1,500 |
+| [Car lift](https://sketchfab.com/3d-models/car-lift-1b4ae76820294373bc19ee16b9a4db61) | Sargone | CC-BY-4.0 | `liftPosts` 6,500/499, `liftArms` 4,466/399 |
 
 ## New engine sound banks
 
@@ -263,3 +342,8 @@ Every texture that ships with an imported car was looked at by eye. Two were tak
 
 Still shipped, origin not stated by the modeller: Fairway's lamp close-ups and Halcyon's lamp atlas. Neither shows a name or badge. Both should be replaced with our own if the game is ever released.
 Earlier commits on the local `night-build` branch still contain the two removed pictures.
+
+## Fonts
+- `assets/fonts/Overpass.ttf`: Overpass, SIL Open Font License 1.1, from the Google Fonts repository (ofl/overpass). Interface text. Licence beside it.
+- `assets/fonts/BarlowCondensed-Medium.ttf`, `-SemiBold.ttf`: Barlow Condensed, SIL Open Font License 1.1, from the Google Fonts repository (ofl/barlowcondensed). Instruments, figures and performance data. Licence beside it.
+- `assets/fonts/ZillaSlab-SemiBold.ttf`: Zilla Slab SemiBold, SIL Open Font License 1.1, from the Google Fonts repository (ofl/zillaslab). Titles and names. Licence beside it.
