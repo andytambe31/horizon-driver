@@ -1,0 +1,1043 @@
+{
+ "afsona": {
+  "wb": 1.404,
+  "htF": 0.851,
+  "htR": 0.836,
+  "wrF": 0.34,
+  "wrR": 0.368,
+  "twF": 0.333,
+  "twR": 0.361,
+  "zf": 2.463,
+  "zr": -2.257,
+  "hw": 1.057,
+  "h": 1.074,
+  "low": 0.118,
+  "belt": 0.762,
+  "plate": [
+   null,
+   null
+  ],
+  "room": {
+   "F": {
+    "straight": 0.05,
+    "pre": 0,
+    "lock": [
+     [
+      0.15,
+      0.05
+     ],
+     [
+      0.3,
+      0.05
+     ],
+     [
+      0.45,
+      0.05
+     ],
+     [
+      0.6,
+      0.05
+     ]
+    ]
+   },
+   "R": {
+    "straight": 0.045,
+    "pre": 0
+   }
+  },
+  "layers": 0,
+  "size": 0,
+  "srcTri": 577698,
+  "tri": {
+   "err": 0.0004,
+   "body": 61112,
+   "glass": 3409,
+   "wheelF": 6175,
+   "hubF": 1337,
+   "wheelR": 4315,
+   "hubR": 1582
+  },
+  "drawn": 91339,
+  "lod": [
+   10262,
+   1181
+  ],
+  "kb": [
+   558,
+   136,
+   0
+  ],
+  "credit": {
+   "title": "Afsona - Modern Electric Vehicle - Hyper Car",
+   "author": "gbarzu (https://sketchfab.com/gbarzu)",
+   "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+   "source": "https://sketchfab.com/3d-models/afsona-modern-electric-vehicle-hyper-car-9fa46080fb204b3ba0c4de40255c57e1"
+  }
+ },
+ "aldrenh": {
+  "wb": 1.362,
+  "htF": 0.766,
+  "htR": 0.766,
+  "wrF": 0.322,
+  "wrR": 0.322,
+  "twF": 0.224,
+  "twR": 0.224,
+  "zf": 2.282,
+  "zr": -2.077,
+  "hw": 0.897,
+  "h": 1.433,
+  "low": 0.141,
+  "belt": 0.919,
+  "plate": [
+   [
+    0,
+    0.416,
+    2.278,
+    0.517,
+    0.127
+   ],
+   [
+    0,
+    0.783,
+    -1.93,
+    0.514,
+    0.126
+   ]
+  ],
+  "room": {
+   "F": {
+    "straight": 0.08,
+    "pre": 0,
+    "lock": [
+     [
+      0.15,
+      0.045
+     ],
+     [
+      0.3,
+      0.04
+     ],
+     [
+      0.45,
+      0.04
+     ],
+     [
+      0.6,
+      0.04
+     ]
+    ]
+   },
+   "R": {
+    "straight": 0.11,
+    "pre": 0
+   }
+  },
+  "layers": 0,
+  "size": 0,
+  "srcTri": 447156,
+  "tri": {
+   "err": 0.0011,
+   "body": 60522,
+   "glass": 4427,
+   "wheelF": 4052,
+   "hubF": 1284,
+   "wheelR": 3994,
+   "hubR": 1270
+  },
+  "drawn": 86149,
+  "lod": [
+   10638,
+   1314
+  ],
+  "kb": [
+   799,
+   158,
+   0
+  ],
+  "credit": {
+   "title": "Mercedes-Benz A45 AMG 2018",
+   "author": "Lexyc16 (https://sketchfab.com/Lexyc16)",
+   "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+   "source": "https://sketchfab.com/3d-models/mercedes-benz-a45-amg-2018-9482f251f9c34a6e91d7777db5934cfc"
+  }
+ },
+ "auriga": {
+  "wb": 1.403,
+  "htF": 0.888,
+  "htR": 0.89,
+  "wrF": 0.336,
+  "wrR": 0.368,
+  "twF": 0.315,
+  "twR": 0.368,
+  "zf": 2.597,
+  "zr": -2.273,
+  "hw": 1.151,
+  "h": 1.14,
+  "low": 0.119,
+  "belt": 0.756,
+  "plate": [
+   null,
+   [
+    0,
+    0.618,
+    -2.185,
+    0.557,
+    0.136
+   ]
+  ],
+  "room": {
+   "F": {
+    "straight": 0.14,
+    "pre": 0,
+    "lock": [
+     [
+      0.15,
+      0.14
+     ],
+     [
+      0.3,
+      0.135
+     ],
+     [
+      0.45,
+      0.14
+     ],
+     [
+      0.6,
+      0.14
+     ]
+    ]
+   },
+   "R": {
+    "straight": 0.005,
+    "pre": 80
+   }
+  },
+  "layers": 0,
+  "size": 0,
+  "srcTri": 259826,
+  "tri": {
+   "err": 0.0002,
+   "body": 60510,
+   "glass": 1482,
+   "wheelF": 5160,
+   "hubF": 3701,
+   "wheelR": 5664,
+   "hubR": 3719
+  },
+  "drawn": 98480,
+  "lod": [
+   11607,
+   956
+  ],
+  "kb": [
+   672,
+   149,
+   0
+  ],
+  "credit": {
+   "title": "2021 Lamborghini Countach LPI 800-4",
+   "author": "Lexyc16 (https://sketchfab.com/Lexyc16)",
+   "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+   "source": "https://sketchfab.com/3d-models/2021-lamborghini-countach-lpi-800-4-d76b94884432422b966d1a7f8815afb5"
+  }
+ },
+ "dodici": {
+  "wb": 1.287,
+  "htF": 0.732,
+  "htR": 0.799,
+  "wrF": 0.319,
+  "wrR": 0.319,
+  "twF": 0.246,
+  "twR": 0.323,
+  "zf": 2.375,
+  "zr": -2.11,
+  "hw": 0.954,
+  "h": 1.153,
+  "low": 0.143,
+  "belt": 0.768,
+  "plate": [
+   null,
+   null
+  ],
+  "room": {
+   "F": {
+    "straight": 0.06,
+    "pre": 0,
+    "lock": [
+     [
+      0.15,
+      0.06
+     ],
+     [
+      0.3,
+      0.06
+     ],
+     [
+      0.45,
+      0.06
+     ],
+     [
+      0.6,
+      0.06
+     ]
+    ]
+   },
+   "R": {
+    "straight": 0.04,
+    "pre": 0
+   }
+  },
+  "layers": 0,
+  "size": 0,
+  "srcTri": 55912,
+  "tri": {
+   "err": 0.0002,
+   "body": 30898,
+   "glass": 0,
+   "wheelF": 2151,
+   "wheelR": 2167
+  },
+  "drawn": 39534,
+  "lod": [
+   7994,
+   942
+  ],
+  "kb": [
+   281,
+   106,
+   0
+  ],
+  "credit": {
+   "title": "Ferrari Testarossa",
+   "author": "Lexyc16 (https://sketchfab.com/Lexyc16)",
+   "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+   "source": "https://sketchfab.com/3d-models/ferrari-testarossa-82b38bec977044be82822ce598abafc6"
+  }
+ },
+ "corvin": {
+  "wb": 1.285,
+  "htF": 0.711,
+  "htR": 0.728,
+  "wrF": 0.304,
+  "wrR": 0.304,
+  "twF": 0.205,
+  "twR": 0.205,
+  "zf": 2.047,
+  "zr": -2.297,
+  "hw": 0.891,
+  "h": 1.395,
+  "low": 0.172,
+  "belt": 0.884,
+  "plate": [
+   [
+    0,
+    0.453,
+    2.049,
+    0.529,
+    0.119
+   ],
+   [
+    0,
+    0.665,
+    -2.182,
+    0.529,
+    0.118
+   ]
+  ],
+  "room": {
+   "F": {
+    "straight": 0.095,
+    "pre": 0,
+    "lock": [
+     [
+      0.15,
+      0.075
+     ],
+     [
+      0.3,
+      0.07
+     ],
+     [
+      0.45,
+      0.07
+     ],
+     [
+      0.6,
+      0.07
+     ]
+    ]
+   },
+   "R": {
+    "straight": 0.145,
+    "pre": 0
+   }
+  },
+  "layers": 0,
+  "size": 0,
+  "srcTri": 360217,
+  "tri": {
+   "err": 0.0002,
+   "body": 68361,
+   "glass": 1696,
+   "wheelF": 6469,
+   "hubF": 672,
+   "wheelR": 6376,
+   "hubR": 668
+  },
+  "drawn": 98427,
+  "lod": [
+   11293,
+   1003
+  ],
+  "kb": [
+   725,
+   156,
+   0
+  ],
+  "credit": {
+   "title": "BMW M3 Coupe (E30) 1986",
+   "author": "Lexyc16 (https://sketchfab.com/Lexyc16)",
+   "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+   "source": "https://sketchfab.com/3d-models/bmw-m3-coupe-e30-1986-8fa21fe97a6042a2a09e0b09fd546b91"
+  }
+ },
+ "fairway": {
+  "wb": 1.162,
+  "htF": 0.738,
+  "htR": 0.736,
+  "wrF": 0.295,
+  "wrR": 0.295,
+  "twF": 0.232,
+  "twR": 0.232,
+  "zf": 2.061,
+  "zr": -2.054,
+  "hw": 0.84,
+  "h": 1.204,
+  "low": 0.152,
+  "belt": 0.674,
+  "plate": [
+   null,
+   [
+    0,
+    0.572,
+    -2.012,
+    0.305,
+    0.142
+   ]
+  ],
+  "room": {
+   "F": {
+    "straight": 0.01,
+    "pre": 0,
+    "lock": [
+     [
+      0.15,
+      0.01
+     ],
+     [
+      0.3,
+      0.01
+     ],
+     [
+      0.45,
+      0.01
+     ],
+     [
+      0.6,
+      0.015
+     ]
+    ]
+   },
+   "R": {
+    "straight": 0.015,
+    "pre": 0
+   }
+  },
+  "layers": 1,
+  "size": 512,
+  "srcTri": 196634,
+  "tri": {
+   "err": 0.0002,
+   "body": 62389,
+   "glass": 2686,
+   "wheelF": 6236,
+   "hubF": 1524,
+   "wheelR": 6213,
+   "hubR": 1528
+  },
+  "drawn": 96077,
+  "lod": [
+   11549,
+   987
+  ],
+  "kb": [
+   862,
+   154,
+   66
+  ],
+  "credit": {
+   "title": "Nissan Fairlady Z S30(240Z) 1978",
+   "author": "Lexyc16 (https://sketchfab.com/Lexyc16)",
+   "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+   "source": "https://sketchfab.com/3d-models/nissan-fairlady-z-s30240z-1978-0d9286ebb8cc426e993e1d398b874a34"
+  }
+ },
+ "falke": {
+  "wb": 1.139,
+  "htF": 0.714,
+  "htR": 0.728,
+  "wrF": 0.318,
+  "wrR": 0.318,
+  "twF": 0.265,
+  "twR": 0.27,
+  "zf": 2.06,
+  "zr": -2.231,
+  "hw": 0.884,
+  "h": 1.297,
+  "low": 0.169,
+  "belt": 0.874,
+  "plate": [
+   null,
+   null
+  ],
+  "room": {
+   "F": {
+    "straight": 0.05,
+    "pre": 0,
+    "lock": [
+     [
+      0.15,
+      0.05
+     ],
+     [
+      0.3,
+      0.045
+     ],
+     [
+      0.45,
+      0.045
+     ],
+     [
+      0.6,
+      0.045
+     ]
+    ]
+   },
+   "R": {
+    "straight": 0.05,
+    "pre": 0
+   }
+  },
+  "layers": 0,
+  "size": 0,
+  "srcTri": 61218,
+  "tri": {
+   "err": 0.0002,
+   "body": 26207,
+   "glass": 0,
+   "wheelF": 5014,
+   "hubF": 980,
+   "wheelR": 5012,
+   "hubR": 980
+  },
+  "drawn": 50179,
+  "lod": [
+   7601,
+   955
+  ],
+  "kb": [
+   338,
+   106,
+   0
+  ],
+  "credit": {
+   "title": "Porsche 911 (930) Turbo 1975",
+   "author": "Lexyc16 (https://sketchfab.com/Lexyc16)",
+   "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+   "source": "https://sketchfab.com/3d-models/porsche-911-930-turbo-1975-de1ffd344c41481892511f7fd332c136"
+  }
+ },
+ "gourami": {
+  "wb": 1.547,
+  "htF": 0.806,
+  "htR": 0.806,
+  "wrF": 0.359,
+  "wrR": 0.359,
+  "twF": 0.273,
+  "twR": 0.273,
+  "zf": 2.506,
+  "zr": -2.896,
+  "hw": 1.028,
+  "h": 1.466,
+  "low": 0.235,
+  "belt": 1.001,
+  "plate": [
+   [
+    0,
+    0.362,
+    2.514,
+    0.523,
+    0.139
+   ],
+   [
+    0,
+    0.529,
+    -2.882,
+    0.499,
+    0.119
+   ]
+  ],
+  "room": {
+   "F": {
+    "straight": 0.045,
+    "pre": 0,
+    "lock": [
+     [
+      0.15,
+      0.045
+     ],
+     [
+      0.3,
+      0.045
+     ],
+     [
+      0.45,
+      0.045
+     ],
+     [
+      0.6,
+      0.045
+     ]
+    ]
+   },
+   "R": {
+    "straight": 0.025,
+    "pre": 0
+   }
+  },
+  "layers": 0,
+  "size": 0,
+  "srcTri": 107768,
+  "tri": {
+   "err": 0.0002,
+   "body": 56667,
+   "glass": 460,
+   "wheelF": 5293,
+   "hubF": 244,
+   "wheelR": 5291,
+   "hubR": 244
+  },
+  "drawn": 79271,
+  "lod": [
+   10687,
+   1020
+  ],
+  "kb": [
+   522,
+   142,
+   0
+  ],
+  "credit": {
+   "title": "Gourami - Luxury Saloon",
+   "author": "Fishboe (https://sketchfab.com/ministephen)",
+   "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+   "source": "https://sketchfab.com/3d-models/gourami-luxury-saloon-bf29aca039c447ab913608e3f6818875"
+  }
+ },
+ "halcyon": {
+  "wb": 1.395,
+  "htF": 0.833,
+  "htR": 0.846,
+  "wrF": 0.327,
+  "wrR": 0.327,
+  "twF": 0.245,
+  "twR": 0.249,
+  "zf": 2.348,
+  "zr": -2.391,
+  "hw": 1.073,
+  "h": 1.235,
+  "low": 0.067,
+  "belt": 0.515,
+  "plate": [
+   [
+    0,
+    0.304,
+    2.32,
+    0.522,
+    0.111
+   ],
+   [
+    0,
+    0.454,
+    -2.356,
+    0.522,
+    0.11
+   ]
+  ],
+  "room": {
+   "F": {
+    "straight": 0.075,
+    "pre": 0,
+    "lock": [
+     [
+      0.15,
+      0.06
+     ],
+     [
+      0.3,
+      0.055
+     ],
+     [
+      0.45,
+      0.055
+     ],
+     [
+      0.6,
+      0.055
+     ]
+    ]
+   },
+   "R": {
+    "straight": 0.05,
+    "pre": 0
+   }
+  },
+  "layers": 3,
+  "size": 512,
+  "srcTri": 296071,
+  "tri": {
+   "err": 0.0011,
+   "body": 68019,
+   "glass": 3780,
+   "wheelF": 6432,
+   "hubF": 1598,
+   "wheelR": 6426,
+   "hubR": 1555
+  },
+  "drawn": 103821,
+  "lod": [
+   10148,
+   874
+  ],
+  "kb": [
+   1379,
+   158,
+   110
+  ],
+  "credit": {
+   "title": "2017 Aston Martin DB11 [5.2L Twin-Turbo V12]",
+   "author": "Hari (https://sketchfab.com/Hari31)",
+   "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+   "source": "https://sketchfab.com/3d-models/2017-aston-martin-db11-52l-twin-turbo-v12-936854ba7dde46f09a47d355d433808c"
+  }
+ },
+ "hoshi": {
+  "wb": 1.271,
+  "htF": 0.782,
+  "htR": 0.782,
+  "wrF": 0.297,
+  "wrR": 0.297,
+  "twF": 0.236,
+  "twR": 0.236,
+  "zf": 2.182,
+  "zr": -2.248,
+  "hw": 0.984,
+  "h": 1.186,
+  "low": 0.125,
+  "belt": 0.776,
+  "plate": [
+   null,
+   null
+  ],
+  "room": {
+   "F": {
+    "straight": 0.05,
+    "pre": 0,
+    "lock": [
+     [
+      0.15,
+      0.05
+     ],
+     [
+      0.3,
+      0.05
+     ],
+     [
+      0.45,
+      0.05
+     ],
+     [
+      0.6,
+      0.055
+     ]
+    ]
+   },
+   "R": {
+    "straight": 0.07,
+    "pre": 0
+   }
+  },
+  "layers": 0,
+  "size": 0,
+  "srcTri": 100362,
+  "tri": {
+   "err": 0.0002,
+   "body": 23194,
+   "glass": 20,
+   "pop": 4757,
+   "popg": 270,
+   "wheelF": 5690,
+   "hubF": 1228,
+   "wheelR": 5685,
+   "hubR": 1208
+  },
+  "drawn": 50836,
+  "lod": [
+   7820,
+   1018
+  ],
+  "kb": [
+   370,
+   113,
+   0
+  ],
+  "credit": {
+   "title": "Honda NSX 1990",
+   "author": "Lexyc16 (https://sketchfab.com/Lexyc16)",
+   "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+   "source": "https://sketchfab.com/3d-models/honda-nsx-1990-1cc15628a00a4739a6b6c01128927c8d"
+  },
+  "pop": [
+   0.42,
+   1.5
+  ]
+ },
+ "raijin": {
+  "wb": 1.33,
+  "htF": 0.709,
+  "htR": 0.709,
+  "wrF": 0.324,
+  "wrR": 0.324,
+  "twF": 0.339,
+  "twR": 0.339,
+  "zf": 2.254,
+  "zr": -2.346,
+  "hw": 0.948,
+  "h": 1.369,
+  "low": 0.154,
+  "belt": 0.929,
+  "plate": [
+   null,
+   null
+  ],
+  "room": {
+   "F": {
+    "straight": 0.055,
+    "pre": 0,
+    "lock": [
+     [
+      0.15,
+      0.055
+     ],
+     [
+      0.3,
+      0.055
+     ],
+     [
+      0.45,
+      0.055
+     ],
+     [
+      0.6,
+      0.055
+     ]
+    ]
+   },
+   "R": {
+    "straight": 0.055,
+    "pre": 0
+   }
+  },
+  "layers": 2,
+  "size": 512,
+  "srcTri": 62468,
+  "tri": {
+   "err": 0.0002,
+   "body": 30188,
+   "glass": 493,
+   "wheelF": 4065,
+   "wheelR": 4082
+  },
+  "drawn": 46975,
+  "lod": [
+   7798,
+   972
+  ],
+  "kb": [
+   432,
+   100,
+   60
+  ],
+  "credit": {
+   "title": "Nissan Skyline R34 GT-R",
+   "author": "Lexyc16 (https://sketchfab.com/Lexyc16)",
+   "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+   "source": "https://sketchfab.com/3d-models/nissan-skyline-r34-gt-r-ff8fb2251dfa4bb9979e7022c5a6666c"
+  }
+ },
+ "stag": {
+  "wb": 1.392,
+  "htF": 0.815,
+  "htR": 0.796,
+  "wrF": 0.326,
+  "wrR": 0.335,
+  "twF": 0.288,
+  "twR": 0.336,
+  "zf": 2.283,
+  "zr": -2.417,
+  "hw": 0.991,
+  "h": 1.378,
+  "low": 0.163,
+  "belt": 0.934,
+  "plate": [
+   null,
+   [
+    0,
+    0.542,
+    -2.355,
+    0.259,
+    0.124
+   ]
+  ],
+  "room": {
+   "F": {
+    "straight": 0.065,
+    "pre": 0,
+    "lock": [
+     [
+      0.15,
+      0.04
+     ],
+     [
+      0.3,
+      0.035
+     ],
+     [
+      0.45,
+      0.035
+     ],
+     [
+      0.6,
+      0.035
+     ]
+    ]
+   },
+   "R": {
+    "straight": 0.04,
+    "pre": 0
+   }
+  },
+  "layers": 0,
+  "size": 0,
+  "srcTri": 204732,
+  "tri": {
+   "err": 0.0004,
+   "body": 61388,
+   "glass": 4328,
+   "wheelF": 6082,
+   "hubF": 1470,
+   "wheelR": 6204,
+   "hubR": 1316
+  },
+  "drawn": 95860,
+  "lod": [
+   11568,
+   1108
+  ],
+  "kb": [
+   625,
+   159,
+   0
+  ],
+  "credit": {
+   "title": "'67 Mustang (High poly)",
+   "author": "Nick Broad (https://sketchfab.com/nickbroad)",
+   "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+   "source": "https://sketchfab.com/3d-models/67-mustang-high-poly-4223fcc87baa4ac58be2910a5367d7d0"
+  }
+ },
+ "warden": {
+  "wb": 1.411,
+  "htF": 0.805,
+  "htR": 0.805,
+  "wrF": 0.389,
+  "wrR": 0.389,
+  "twF": 0.251,
+  "twR": 0.251,
+  "zf": 1.983,
+  "zr": -2.617,
+  "hw": 0.949,
+  "h": 2.326,
+  "low": 0.111,
+  "belt": 1.31,
+  "plate": [
+   null,
+   null
+  ],
+  "room": {
+   "F": {
+    "straight": 0,
+    "pre": 227,
+    "lock": [
+     [
+      0.15,
+      0
+     ],
+     [
+      0.3,
+      0
+     ],
+     [
+      0.45,
+      0
+     ],
+     [
+      0.6,
+      0
+     ]
+    ]
+   },
+   "R": {
+    "straight": 0.045,
+    "pre": 8
+   }
+  },
+  "layers": 0,
+  "size": 0,
+  "srcTri": 687678,
+  "tri": {
+   "err": 0.001,
+   "body": 70556,
+   "glass": 4262,
+   "wheelF": 2748,
+   "wheelR": 2782
+  },
+  "drawn": 85878,
+  "lod": [
+   10186,
+   967
+  ],
+  "kb": [
+   1015,
+   142,
+   0
+  ],
+  "credit": {
+   "title": "Land Rover Defender 110",
+   "author": "meeww (https://sketchfab.com/meeww)",
+   "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+   "source": "https://sketchfab.com/3d-models/land-rover-defender-110-5773ec04488b46148816b5f7a9f3f44f"
+  }
+ }
+}
