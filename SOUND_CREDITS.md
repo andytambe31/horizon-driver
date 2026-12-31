@@ -61,3 +61,6 @@ The six-cylinder and V8 sounds are **not** recordings of those engines. They are
 | [427893](https://freesound.org/s/427893/) | Bird Chirps | smokeyvw | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | sheet |
 | [433697](https://freesound.org/s/433697/) | Barking dog far away | dersuperanton | [CC BY 3.0](http://creativecommons.org/licenses/by/3.0/) | sheet |
 | [434196](https://freesound.org/s/434196/) | woodpecker.wav | goinon | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | sheet |
+
+## Music
+The tune "Birch Lane", the garage radios and all small signals are original to Horizon Drive and synthesised in the browser by `src/86c_music.js`. No recording or outside composition is used.
