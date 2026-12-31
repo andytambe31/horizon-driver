@@ -9,7 +9,7 @@ Checked 29 December 2026 against the files on disk. This is a record of evidence
 **How it was checked.**
 - The 3D car sources carry author, licence and URL inside the file (`asset.extras` or `asset.copyright`).
 - The 35 files present on the first pass were rebuilt from the recorded sources or scripts and came out byte for byte identical. For the 16 tree images this proves only the last step (raw atlas to WebP); the earlier step, `tools/bake_trees.html`, was read but not re-run.
-- `surf_c.bc3.gz` and `surf_n.bc3.gz` came later and hold layers 0 to 19 below, compressed for the graphics chip. They were not part of that rebuild check.
+- `surf_c.*.bc3.gz` and `surf_n.*.bc3.gz` (`low`: every level but the sharpest, loaded before the menu; `top`: the sharpest, loaded after it) came later and hold layers 0 to 19 below, compressed for the graphics chip. They were not part of that rebuild check.
 - The three `wear_*.webp` files were added while this was being written. Their script reads no image or model files.
 
 ## Licences used
@@ -69,7 +69,7 @@ Trees are no longer pictures of scanned trees. Since 30 December 2026 all seven 
 
 ## 3. Ground, road and wall surfaces (Poly Haven, CC0, no credit required, redistribution allowed)
 
-`surf_c.bc3.gz` (colour) and `surf_n.bc3.gz` (normal and roughness) hold all 20 surfaces below. `surf_color.webp` and `surf_nrm.webp` are the fallback:
+`surf_c.low/top.bc3.gz` (colour) and `surf_n.low/top.bc3.gz` (normal and roughness) hold all 20 surfaces below. `surf_color.webp` and `surf_nrm.webp` are the fallback:
 
 | Layer | Source | Authors |
 |---|---|---|
